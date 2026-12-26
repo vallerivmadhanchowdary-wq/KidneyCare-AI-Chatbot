@@ -1,0 +1,15 @@
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+vector_db/
+data/
+node_modules/
+dist/
+.vscode/
+.idea/
+*.log
+.DS_Store
